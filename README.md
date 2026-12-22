@@ -16,13 +16,19 @@ Low-poly • PBR • Game-ready
 
 10 elemental fantasy weapons. 🎄 [20% OFF](https://itch.io/s/245824/christmas-sale-elemental-weapons-vol1) until 1 January 2027 — Pack ~~$24.99~~ **$19.99** • Single ~~$9.99~~ **$7.99**
 
+🌋 [Volcanic Katana](https://waitwhat-gaming.itch.io/volcanic-katana) • ❄️ [Frost Greatsword](https://waitwhat-gaming.itch.io/frost-greatsword) • ⚡ [Lightning Spear](https://waitwhat-gaming.itch.io/lightning-spear-stylized-fantasy-weapon-low-poly-pbr-game-ready) • ☠️ [Poison Dagger](https://waitwhat-gaming.itch.io/poison-dagger-stylized-fantasy-weapon-low-poly-pbr-game-ready) • 🌑 [Shadow Scythe](https://waitwhat-gaming.itch.io/shadow-scythe-stylized-fantasy-weapon-low-poly-pbr-game-ready) • ☀️ [Solar Hammer](https://waitwhat-gaming.itch.io/solar-hammer-stylized-fantasy-weapon-low-poly-pbr-game-ready) • 🌊 [Ocean Trident](https://waitwhat-gaming.itch.io/ocean-trident-stylized-fantasy-weapon-low-poly-pbr-game-ready) • 🪨 [Earth Axe](https://waitwhat-gaming.itch.io/earth-axe-stylized-fantasy-weapon-low-poly-pbr-game-ready) • 🌪️ [Wind Bow](https://waitwhat-gaming.itch.io/wind-bow-stylized-fantasy-weapon-low-poly-pbr-game-ready) • 🌙 [Blood Moon Rapier](https://waitwhat-gaming.itch.io/blood-moon-rapier-stylized-fantasy-weapon-low-poly-pbr-game-ready)
+
 ## 🛡️ Elemental Shields Vol. 2 — Coming Soon
 
 10 elemental shields matching Vol. 1. Pack $24.99 • Single $9.99
 
+🌋 Volcanic Shield • ❄️ Frost Shield • ⚡ Lightning Shield • ☠️ Poison Shield • 🌑 Shadow Shield • ☀️ Solar Shield • 🌊 Ocean Shield • 🪨 Earth Shield • 🌪️ Wind Shield • 🌙 Blood Moon Shield
+
 ## ⚔️ Elemental Armor Vol. 3 — Coming Soon
 
 10 elemental helmets matching Vol. 1. Pack $24.99 • Single $9.99
+
+🌋 Volcanic Helmet • ❄️ Frost Helmet • ⚡ Lightning Helmet • ☠️ Poison Helmet • 🌑 Shadow Helmet • ☀️ Solar Helmet • 🌊 Ocean Helmet • 🪨 Earth Helmet • 🌪️ Wind Helmet • 🌙 Blood Moon Helmet
 
 ---
 
