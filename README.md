@@ -6,6 +6,12 @@
 
 ## 🔥 Elemental Weapons Vol. 1 — OUT NOW ❄️⚡
 
+### 🎄 Christmas & New Year Sale — 20% OFF until 1 Jan 2027 🎉
+
+**Pack $24.99 → $19.99** • Singles $9.99 → $7.99
+
+👉 Sale: https://itch.io/s/245824/christmas-sale-elemental-weapons-vol1
+
 10 stylized elemental fantasy weapons for Unity, Unreal & Godot.
 
 🛒 **Get it on itch.io:** https://waitwhat-gaming.itch.io/
