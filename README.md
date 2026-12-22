@@ -4,27 +4,29 @@
 
 ### Stylized game assets — Low-poly • PBR • Game-ready
 
-**Elemental Weapons Vol. 1** 🔥❄️⚡
+## 🔥 Elemental Weapons Vol. 1 — OUT NOW ❄️⚡
 
 10 stylized elemental fantasy weapons for Unity, Unreal & Godot.
 
-| Weapon | Element |
-|---|---|
-| Volcanic Katana | 🔥 Fire |
-| Frost Greatsword | ❄️ Ice |
-| Lightning Spear | ⚡ Lightning |
-| Poison Dagger | ☠️ Poison |
-| Shadow Scythe | 🌑 Shadow |
-| Solar Hammer | ☀️ Solar |
-| Ocean Trident | 🌊 Ocean |
-| Earth Axe | 🪨 Earth |
-| Wind Bow | 🌪️ Wind |
-| Blood Moon Rapier | 🌙 Blood Moon |
-
-**Specs:** single mesh • pivot on grip • 2048 PBR (BaseColor / Emissive / Roughness / Normal) • GLB + OBJ
-
 🛒 **Get it on itch.io:** https://waitwhat-gaming.itch.io/
 
-*Singles $9.99 • Full pack $24.99*
+**Full pack $24.99** • Singles $9.99
+
+| Weapon | Element | Link |
+|---|---|---|
+| Volcanic Katana | 🔥 Fire | [itch.io](https://waitwhat-gaming.itch.io/volcanic-katana) |
+| Frost Greatsword | ❄️ Ice | [itch.io](https://waitwhat-gaming.itch.io/frost-greatsword) |
+| Lightning Spear | ⚡ Lightning | [itch.io](https://waitwhat-gaming.itch.io/lightning-spear-stylized-fantasy-weapon-low-poly-pbr-game-ready) |
+| Poison Dagger | ☠️ Poison | [itch.io](https://waitwhat-gaming.itch.io/poison-dagger-stylized-fantasy-weapon-low-poly-pbr-game-ready) |
+| Shadow Scythe | 🌑 Shadow | [itch.io](https://waitwhat-gaming.itch.io/shadow-scythe-stylized-fantasy-weapon-low-poly-pbr-game-ready) |
+| Solar Hammer | ☀️ Solar | [itch.io](https://waitwhat-gaming.itch.io/solar-hammer-stylized-fantasy-weapon-low-poly-pbr-game-ready) |
+| Ocean Trident | 🌊 Ocean | [itch.io](https://waitwhat-gaming.itch.io/ocean-trident-stylized-fantasy-weapon-low-poly-pbr-game-ready) |
+| Earth Axe | 🪨 Earth | [itch.io](https://waitwhat-gaming.itch.io/earth-axe-stylized-fantasy-weapon-low-poly-pbr-game-ready) |
+| Wind Bow | 🌪️ Wind | [itch.io](https://waitwhat-gaming.itch.io/wind-bow-stylized-fantasy-weapon-low-poly-pbr-game-ready) |
+| Blood Moon Rapier | 🌙 Blood Moon | [itch.io](https://waitwhat-gaming.itch.io/blood-moon-rapier-stylized-fantasy-weapon-low-poly-pbr-game-ready) |
+
+**Pack:** https://waitwhat-gaming.itch.io/elemental-weapons-vol1-stylized-fantasy-weapon-low-poly-pbr-game-ready
+
+**Specs:** single mesh • pivot on grip • 2048 PBR (BaseColor / Emissive / Roughness / Normal) • GLB + OBJ • Unity / Unreal / Godot
 
 </div>
