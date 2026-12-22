@@ -7,6 +7,7 @@
 Low-poly • PBR • Game-ready
 
 [![itch.io](https://img.shields.io/badge/itch.io-WaitWhat_Gaming-fa5c5c?style=for-the-badge&logo=itchdotio&logoColor=white)](https://waitwhat-gaming.itch.io/)
+[![Gumroad](https://img.shields.io/badge/Gumroad-WaitWhat_Gaming-ff7a00?style=for-the-badge)](https://waitwhatgaming.gumroad.com)
 [![Sale](https://img.shields.io/badge/Christmas_Sale-20%25_OFF-ff7a00?style=for-the-badge)](https://itch.io/s/245824/christmas-sale-elemental-weapons-vol1)
 
 ---
@@ -26,6 +27,10 @@ Low-poly • PBR • Game-ready
 ---
 
 **Specs:** Stylized low-poly • Single mesh • 2048 PBR • GLB + OBJ • Unity / Unreal / Godot
+
+### Follow WaitWhat Gaming
+
+[Facebook](https://facebook.com/waitwhatgaming) • [Instagram](https://instagram.com/wait.what_gaming) • [Threads](https://threads.net/@wait.what_gaming) • [X](https://x.com/WaitWhat_Gaming) • [TikTok](https://tiktok.com/@wait.what_gaming)
 
 *Made by WaitWhat Gaming*
 
