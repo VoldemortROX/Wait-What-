@@ -3,6 +3,7 @@
 # ⚔️ WaitWhat Gaming
 
 **Stylized game assets for indie developers**
+
 Low-poly • PBR • Game-ready
 
 [![itch.io](https://img.shields.io/badge/itch.io-WaitWhat_Gaming-fa5c5c?style=for-the-badge&logo=itchdotio&logoColor=white)](https://waitwhat-gaming.itch.io/)
@@ -20,12 +21,12 @@ Low-poly • PBR • Game-ready
 |:---:|:---:|
 | ~~$24.99~~ **$19.99** | ~~$9.99~~ **$7.99** |
 
-</div>
+---
 
 ### ⚔️ The Weapons
 
 |  | Weapon | Element |
-|:---:|---|---|
+|:---:|:---:|:---:|
 | 🔥 | [Volcanic Katana](https://waitwhat-gaming.itch.io/volcanic-katana) | Fire |
 | ❄️ | [Frost Greatsword](https://waitwhat-gaming.itch.io/frost-greatsword) | Ice |
 | ⚡ | [Lightning Spear](https://waitwhat-gaming.itch.io/lightning-spear-stylized-fantasy-weapon-low-poly-pbr-game-ready) | Lightning |
@@ -37,15 +38,21 @@ Low-poly • PBR • Game-ready
 | 🌪️ | [Wind Bow](https://waitwhat-gaming.itch.io/wind-bow-stylized-fantasy-weapon-low-poly-pbr-game-ready) | Wind |
 | 🌙 | [Blood Moon Rapier](https://waitwhat-gaming.itch.io/blood-moon-rapier-stylized-fantasy-weapon-low-poly-pbr-game-ready) | Blood Moon |
 
+---
+
 ### 🛠️ Specs
 
-- **Style:** Stylized low-poly, hand-painted look
-- **Mesh:** Single mesh per weapon, pivot on grip
-- **Textures:** 2048 PBR — BaseColor / Emissive / Roughness / Normal
-- **Formats:** GLB + OBJ
-- **Engines:** Unity • Unreal • Godot
+**Style:** Stylized low-poly, hand-painted look
 
-<div align="center">
+**Mesh:** Single mesh per weapon, pivot on grip
+
+**Textures:** 2048 PBR — BaseColor / Emissive / Roughness / Normal
+
+**Formats:** GLB + OBJ
+
+**Engines:** Unity • Unreal • Godot
+
+---
 
 ### 👉 [Get Elemental Weapons Vol. 1 on itch.io](https://waitwhat-gaming.itch.io/elemental-weapons-vol1-stylized-fantasy-weapon-low-poly-pbr-game-ready)
 
