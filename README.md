@@ -8,6 +8,7 @@ High-poly • Rigged • PBR • Game-ready
 
 [![itch.io](https://img.shields.io/badge/itch.io-WaitWhat_Gaming-fa5c5c?style=for-the-badge&logo=itchdotio&logoColor=white)](https://waitwhat-gaming.itch.io/)
 [![Gumroad](https://img.shields.io/badge/Gumroad-WaitWhat_Gaming-ff7a00?style=for-the-badge)](https://waitwhatgaming.gumroad.com)
+[![Follow](https://img.shields.io/badge/Follow-Free_Drops_%2B_Sale_Alerts-ff7a00?style=for-the-badge)](https://waitwhatgaming.gumroad.com/subscribe)
 [![Sale](https://img.shields.io/badge/Christmas_Sale-20%25_OFF-ff7a00?style=for-the-badge)](https://itch.io/s/245824/christmas-sale-elemental-weapons-vol1)
 
 ---
@@ -33,6 +34,10 @@ High-poly • Rigged • PBR • Game-ready
 ---
 
 **Specs:** Vol.1 HD high-poly rigged (6.4k–11.3k tris, GLB skinning joints, CoreSpin animation) • 2048 PBR • GLB + OBJ • Unity / Unreal / Godot
+
+### 👉 [Follow for new packs, free drops + sale alerts](https://waitwhatgaming.gumroad.com/subscribe)
+
+No Gumroad account needed — just your email.
 
 ### Follow WaitWhat Gaming
 
